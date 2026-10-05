@@ -10,33 +10,154 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AboutRouteImport } from './routes/about'
+import { Route as ContactRouteImport } from './routes/contact'
+import { Route as ExperienceRouteImport } from './routes/experience'
+import { Route as WritingRouteImport } from './routes/writing'
+import { Route as WorkIndexRouteImport } from './routes/work.index'
+import { Route as WorkCelestialParadiseRouteImport } from './routes/work.celestial-paradise'
+import { Route as WorkNikeDcfRouteImport } from './routes/work.nike-dcf'
+import { Route as WorkScarcityMarketingRouteImport } from './routes/work.scarcity-marketing'
+import { Route as WorkShippingMarketsRouteImport } from './routes/work.shipping-markets'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AboutRoute = AboutRouteImport.update({
+  id: '/about',
+  path: '/about',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ContactRoute = ContactRouteImport.update({
+  id: '/contact',
+  path: '/contact',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ExperienceRoute = ExperienceRouteImport.update({
+  id: '/experience',
+  path: '/experience',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const WritingRoute = WritingRouteImport.update({
+  id: '/writing',
+  path: '/writing',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const WorkIndexRoute = WorkIndexRouteImport.update({
+  id: '/work/',
+  path: '/work/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const WorkCelestialParadiseRoute = WorkCelestialParadiseRouteImport.update({
+  id: '/work/celestial-paradise',
+  path: '/work/celestial-paradise',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const WorkNikeDcfRoute = WorkNikeDcfRouteImport.update({
+  id: '/work/nike-dcf',
+  path: '/work/nike-dcf',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const WorkScarcityMarketingRoute = WorkScarcityMarketingRouteImport.update({
+  id: '/work/scarcity-marketing',
+  path: '/work/scarcity-marketing',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const WorkShippingMarketsRoute = WorkShippingMarketsRouteImport.update({
+  id: '/work/shipping-markets',
+  path: '/work/shipping-markets',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
+  '/contact': typeof ContactRoute
+  '/experience': typeof ExperienceRoute
+  '/writing': typeof WritingRoute
+  '/work/celestial-paradise': typeof WorkCelestialParadiseRoute
+  '/work/nike-dcf': typeof WorkNikeDcfRoute
+  '/work/scarcity-marketing': typeof WorkScarcityMarketingRoute
+  '/work/shipping-markets': typeof WorkShippingMarketsRoute
+  '/work/': typeof WorkIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
+  '/contact': typeof ContactRoute
+  '/experience': typeof ExperienceRoute
+  '/writing': typeof WritingRoute
+  '/work/celestial-paradise': typeof WorkCelestialParadiseRoute
+  '/work/nike-dcf': typeof WorkNikeDcfRoute
+  '/work/scarcity-marketing': typeof WorkScarcityMarketingRoute
+  '/work/shipping-markets': typeof WorkShippingMarketsRoute
+  '/work': typeof WorkIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
+  '/contact': typeof ContactRoute
+  '/experience': typeof ExperienceRoute
+  '/writing': typeof WritingRoute
+  '/work/celestial-paradise': typeof WorkCelestialParadiseRoute
+  '/work/nike-dcf': typeof WorkNikeDcfRoute
+  '/work/scarcity-marketing': typeof WorkScarcityMarketingRoute
+  '/work/shipping-markets': typeof WorkShippingMarketsRoute
+  '/work/': typeof WorkIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/about'
+    | '/contact'
+    | '/experience'
+    | '/writing'
+    | '/work/celestial-paradise'
+    | '/work/nike-dcf'
+    | '/work/scarcity-marketing'
+    | '/work/shipping-markets'
+    | '/work/'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/about'
+    | '/contact'
+    | '/experience'
+    | '/writing'
+    | '/work/celestial-paradise'
+    | '/work/nike-dcf'
+    | '/work/scarcity-marketing'
+    | '/work/shipping-markets'
+    | '/work'
+  id:
+    | '__root__'
+    | '/'
+    | '/about'
+    | '/contact'
+    | '/experience'
+    | '/writing'
+    | '/work/celestial-paradise'
+    | '/work/nike-dcf'
+    | '/work/scarcity-marketing'
+    | '/work/shipping-markets'
+    | '/work/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AboutRoute: typeof AboutRoute
+  ContactRoute: typeof ContactRoute
+  ExperienceRoute: typeof ExperienceRoute
+  WritingRoute: typeof WritingRoute
+  WorkCelestialParadiseRoute: typeof WorkCelestialParadiseRoute
+  WorkNikeDcfRoute: typeof WorkNikeDcfRoute
+  WorkScarcityMarketingRoute: typeof WorkScarcityMarketingRoute
+  WorkShippingMarketsRoute: typeof WorkShippingMarketsRoute
+  WorkIndexRoute: typeof WorkIndexRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +169,83 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/about': {
+      id: '/about'
+      path: '/about'
+      fullPath: '/about'
+      preLoaderRoute: typeof AboutRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/contact': {
+      id: '/contact'
+      path: '/contact'
+      fullPath: '/contact'
+      preLoaderRoute: typeof ContactRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/experience': {
+      id: '/experience'
+      path: '/experience'
+      fullPath: '/experience'
+      preLoaderRoute: typeof ExperienceRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/writing': {
+      id: '/writing'
+      path: '/writing'
+      fullPath: '/writing'
+      preLoaderRoute: typeof WritingRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/work/': {
+      id: '/work/'
+      path: '/work'
+      fullPath: '/work/'
+      preLoaderRoute: typeof WorkIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/work/celestial-paradise': {
+      id: '/work/celestial-paradise'
+      path: '/work/celestial-paradise'
+      fullPath: '/work/celestial-paradise'
+      preLoaderRoute: typeof WorkCelestialParadiseRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/work/nike-dcf': {
+      id: '/work/nike-dcf'
+      path: '/work/nike-dcf'
+      fullPath: '/work/nike-dcf'
+      preLoaderRoute: typeof WorkNikeDcfRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/work/scarcity-marketing': {
+      id: '/work/scarcity-marketing'
+      path: '/work/scarcity-marketing'
+      fullPath: '/work/scarcity-marketing'
+      preLoaderRoute: typeof WorkScarcityMarketingRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/work/shipping-markets': {
+      id: '/work/shipping-markets'
+      path: '/work/shipping-markets'
+      fullPath: '/work/shipping-markets'
+      preLoaderRoute: typeof WorkShippingMarketsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AboutRoute: AboutRoute,
+  ContactRoute: ContactRoute,
+  ExperienceRoute: ExperienceRoute,
+  WritingRoute: WritingRoute,
+  WorkCelestialParadiseRoute: WorkCelestialParadiseRoute,
+  WorkNikeDcfRoute: WorkNikeDcfRoute,
+  WorkScarcityMarketingRoute: WorkScarcityMarketingRoute,
+  WorkShippingMarketsRoute: WorkShippingMarketsRoute,
+  WorkIndexRoute: WorkIndexRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
