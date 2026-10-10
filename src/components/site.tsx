@@ -65,7 +65,7 @@ export function Footer() {
           <Link to="/about" className="hover:text-foreground">About</Link>
           <Link to="/work" className="hover:text-foreground">Work</Link>
           <Link to="/writing" className="hover:text-foreground">Writing</Link>
-          <a href="#" aria-disabled className="hover:text-foreground" title="LinkedIn URL to be added">LinkedIn</a>
+          <a href="https://www.linkedin.com/in/vivaangulatidubai/" target="_blank" rel="noopener noreferrer" className="hover:text-foreground" aria-label="Vivaan Gulati on LinkedIn">Vivaan Gulati</a>
         </nav>
       </div>
       <div className="container-site pb-10 text-xs text-muted-foreground">© 2026 Vivaan Gulati</div>

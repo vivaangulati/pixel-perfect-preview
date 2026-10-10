@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { meta, NextLink, PageHero, Placeholder, Prose, Section } from "@/components/site";
+import { meta, NextLink, PageHero, Prose, Section } from "@/components/site";
 
 export const Route = createFileRoute("/work/shipping-markets")({
   head: () =>
@@ -28,7 +28,6 @@ function Shipping() {
         title="Shipping Markets"
         subtitle="Understanding the connection between physical commodities and financial markets."
       />
-      <div className="container-site pb-16"><Placeholder label="Shipping / market imagery" ratio="aspect-[16/8]" /></div>
       <Section label="01" title="The landscape">
         <dl className="divide-y divide-border border-y border-border">
           {topics.map(([t, d]) => (
@@ -44,7 +43,6 @@ function Shipping() {
           <p>These are observations from a week spent around a futures and shipping desk — not the view of a trader.</p>
           <p>[Personal observations to be added: what stood out about how brokers, traders and clients interact, and how physical and financial markets connect in practice.]</p>
         </Prose>
-        <a href="#" className="link-quiet mt-10 text-sm" title="Link to full SSY article to be added">Read the full article →</a>
       </Section>
       <NextLink to="/work/celestial-paradise" label="Celestial Paradise" />
     </>

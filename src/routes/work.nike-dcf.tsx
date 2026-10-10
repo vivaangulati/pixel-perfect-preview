@@ -1,5 +1,8 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { meta, NextLink, PageHero, Placeholder, Prose, Section } from "@/components/site";
+import { meta, NextLink, PageHero, Prose, Section } from "@/components/site";
+import sensitivity from "@/assets/nike-sensitivity.png.asset.json";
+import valuation from "@/assets/nike-valuation.png.asset.json";
+import model from "@/assets/nike-model.png.asset.json";
 
 export const Route = createFileRoute("/work/nike-dcf")({
   head: () =>
@@ -57,17 +60,17 @@ function Nike() {
             <tr className="border-b border-foreground"><th className="eyebrow py-3 font-normal">Case</th><th className="eyebrow py-3 font-normal">Implied value / share</th><th className="eyebrow py-3 font-normal">Notes</th></tr>
           </thead>
           <tbody>
-            <tr className="border-b border-border"><td className="py-4">Bear</td><td className="py-4 text-muted-foreground">[To be added]</td><td className="py-4 text-muted-foreground">[Assumptions to be added]</td></tr>
+            <tr className="border-b border-border"><td className="py-4">Bear</td><td className="py-4 text-muted-foreground">—</td><td className="py-4 text-muted-foreground">—</td></tr>
             <tr className="border-b border-border"><td className="py-4 font-medium">Base</td><td className="py-4 font-medium">$43.55</td><td className="py-4 text-muted-foreground">WACC 9.2%, terminal growth 2.5%</td></tr>
-            <tr className="border-b border-border"><td className="py-4">Bull</td><td className="py-4 text-muted-foreground">[To be added]</td><td className="py-4 text-muted-foreground">[Assumptions to be added]</td></tr>
+            <tr className="border-b border-border"><td className="py-4">Bull</td><td className="py-4 text-muted-foreground">—</td><td className="py-4 text-muted-foreground">—</td></tr>
           </tbody>
         </table>
         <p className="eyebrow mb-4 mt-14">Sensitivity analysis — WACC × terminal growth</p>
-        <Placeholder label="Sensitivity table to be added" ratio="aspect-[16/7]" />
-        <p className="eyebrow mb-4 mt-14">Valuation chart</p>
-        <Placeholder label="Valuation chart to be added" ratio="aspect-[16/9]" />
+        <img src={sensitivity.url} alt="Implied share price sensitivity table by WACC and terminal growth rate" className="h-auto w-full" loading="lazy" />
+        <p className="eyebrow mb-4 mt-14">Valuation summary</p>
+        <img src={valuation.url} alt="Nike valuation summary including market price, base value and scenario values" className="h-auto w-full" loading="lazy" />
         <p className="eyebrow mb-4 mt-14">Model screenshots</p>
-        <Placeholder label="Nike valuation model screenshots" ratio="aspect-[16/9]" />
+        <img src={model.url} alt="Nike DCF key assumptions and five-year financial forecast" className="h-auto w-full" loading="lazy" />
       </Section>
       <NextLink to="/work/scarcity-marketing" label="Scarcity Marketing" />
     </>
