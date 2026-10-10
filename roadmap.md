@@ -1,0 +1,5 @@
+- [ ] Update Celestial Paradise sections and collage with uploaded images.
+- [ ] Keep only base scenario value and add uploaded Nike tables.
+- [ ] Label research work in progress; remove shipping imagery and article link.
+- [ ] Replace email with Vivaan Gulati LinkedIn profile.
+- [ ] Verify changed pages and existing route tests.
