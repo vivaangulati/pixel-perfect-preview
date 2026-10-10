@@ -5,7 +5,7 @@ export const Route = createFileRoute("/work/scarcity-marketing")({
   head: () =>
     meta(
       "Scarcity Marketing in Luxury Streetwear — Vivaan Gulati",
-      "Independent research on how limited supply, controlled distribution and perceived exclusivity influence demand in luxury streetwear.",
+       "Work-in-progress research on how limited supply, controlled distribution and perceived exclusivity influence demand in luxury streetwear. Not yet completed.",
     ),
   component: Scarcity,
 });
@@ -21,9 +21,9 @@ function Scarcity() {
   return (
     <>
       <PageHero
-        eyebrow="Research paper — Consumer behaviour — 2026"
+        eyebrow="Research paper — Work in progress — 2026"
         title="The Role of Scarcity Marketing in the Luxury Streetwear Market"
-        subtitle="How limited supply, controlled distribution and perceived exclusivity influence demand."
+        subtitle="How limited supply, controlled distribution and perceived exclusivity influence demand. This research is a work in progress and is not yet completed."
       />
       <Section label="§1" title="Research question">
         <p className="display text-3xl md:text-4xl">How does scarcity marketing influence perceived value and consumer demand in luxury streetwear?</p>
@@ -44,7 +44,7 @@ function Scarcity() {
           ))}
         </ol>
       </Section>
-      <Section label="§4" title="Key findings">
+       <Section label="§4" title="Preliminary findings">
         <div className="space-y-10">
           {findings.map(([t, d], i) => (
             <article key={t} className="grid gap-3 border-t border-foreground pt-6 md:grid-cols-[4rem_1fr]">
@@ -56,8 +56,7 @@ function Scarcity() {
             </article>
           ))}
         </div>
-        <p className="mt-10 text-sm italic text-muted-foreground">These are conclusions drawn from this research, not universal laws.</p>
-        <a href="#" className="link-quiet mt-10 text-sm" title="Full paper PDF to be attached">Read full paper →</a>
+        <p className="mt-10 text-sm italic text-muted-foreground">These preliminary observations are part of ongoing research, not final conclusions.</p>
       </Section>
       <NextLink to="/work/shipping-markets" label="Shipping Markets" />
     </>

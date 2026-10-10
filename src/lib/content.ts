@@ -25,9 +25,9 @@ export const projects = [
     n: "03",
     to: "/work/scarcity-marketing",
     title: "Scarcity Marketing in Luxury Streetwear",
-    category: "Research / Consumer behaviour",
+     category: "Research / Consumer behaviour / Work in progress",
     description:
-      "Independent research into how limited supply, controlled distribution and perceived exclusivity influence consumer demand in luxury streetwear.",
+       "Work-in-progress research into how limited supply, controlled distribution and perceived exclusivity influence consumer demand in luxury streetwear.",
     year: "2026",
     cta: "Read research",
   },
@@ -47,7 +47,7 @@ export const projects = [
 export const articles = [
   {
     to: "/work/scarcity-marketing",
-    category: "Research",
+     category: "Research — Work in progress",
     year: "2026",
     read: "Reading time TBC",
     title: "The Role of Scarcity Marketing in the Luxury Streetwear Market",

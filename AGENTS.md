@@ -10,3 +10,4 @@
 <!-- LOVABLE:END -->
 
 - Shared site chrome and page primitives (Nav, Footer, PageHero, Section, Placeholder, meta) live in src/components/site.tsx; project/article data in src/lib/content.ts — keeps pages consistent.
+- Uploaded project imagery and model tables are served through imported Lovable Asset pointers — preserves the original media without storing binaries in source.
