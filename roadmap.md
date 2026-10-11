@@ -3,3 +3,5 @@
 - [x] Label research work in progress; remove shipping imagery and article link.
 - [x] Replace email with Vivaan Gulati LinkedIn profile.
 - [x] Verify changed pages and existing route tests.
+- [x] Add uploaded Celestial Paradise and Shipping Markets photos to the Work page.
+- [x] Remove the First drop section from the Celestial Paradise page.
