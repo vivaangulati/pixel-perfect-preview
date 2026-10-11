@@ -1,3 +1,6 @@
+import cpMark from "@/assets/cp-mark.png.asset.json";
+import shipPhoto from "@/assets/shipping-container-ship.png.asset.json";
+
 export const projects = [
   {
     n: "01",
@@ -8,7 +11,8 @@ export const projects = [
       "A luxury-minimal streetwear brand built from concept through product development, manufacturing, marketing and launch.",
     year: "2025–2026",
     cta: "View project",
-    image: "CP product photography",
+    image: cpMark.url,
+    imageAlt: "Celestial Paradise brand mark",
   },
   {
     n: "02",
@@ -40,7 +44,8 @@ export const projects = [
       "An independent look into shipping markets, freight rates, shipbroking, futures and the relationship between physical and financial markets following experience on a futures desk.",
     year: "2026",
     cta: "Read article",
-    image: "Shipping / market imagery",
+    image: shipPhoto.url,
+    imageAlt: "Container ship underway at sea",
   },
 ] as const;
 

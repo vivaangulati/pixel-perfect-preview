@@ -1,5 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { meta, Placeholder } from "@/components/site";
+import { meta } from "@/components/site";
 import { projects } from "@/lib/content";
 
 export const Route = createFileRoute("/")({
@@ -90,7 +90,12 @@ export function WorkList() {
                 <span className="eyebrow">WACC 9.2% · Terminal growth 2.5%</span>
               </div>
             ) : "image" in p ? (
-              <Placeholder label={p.image} className="transition-transform duration-700 group-hover:scale-[1.01]" />
+              <img
+                src={p.image}
+                alt={p.imageAlt}
+                loading="lazy"
+                className="aspect-[4/3] w-full object-cover transition-transform duration-700 group-hover:scale-[1.01]"
+              />
             ) : (
               <div className="flex aspect-[4/3] flex-col justify-between border border-border p-6 md:p-8">
                 <span className="eyebrow">Research question</span>
