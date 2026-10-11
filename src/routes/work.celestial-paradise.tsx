@@ -8,7 +8,7 @@ export const Route = createFileRoute("/work/celestial-paradise")({
   head: () =>
     meta(
       "Celestial Paradise — Case study · Vivaan Gulati",
-      "Building a luxury-minimal streetwear brand from the ground up — the idea, the build, the first drop and what it taught me.",
+      "Building a luxury-minimal streetwear brand from the ground up — the idea, the build and what it taught me.",
     ),
   component: CP,
 });
