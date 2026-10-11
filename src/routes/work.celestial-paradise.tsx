@@ -61,14 +61,7 @@ function CP() {
         </ul>
       </Section>
 
-      <Section label="02" title="First drop">
-        <Prose>
-          <p>The first drop didn't perform the way I expected.</p>
-          <p>That gap between what I hoped would happen and what actually happened turned out to be the most useful part of the whole project.</p>
-        </Prose>
-      </Section>
-
-      <Section label="03" title="What I learned">
+      <Section label="02" title="What I learned">
         <ol className="divide-y divide-border border-y border-border">
           {lessons.map((l, i) => (
             <li key={l} className="flex gap-6 py-6">
